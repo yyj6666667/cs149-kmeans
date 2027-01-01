@@ -1,0 +1,36 @@
+starter
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 7277.165 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log
+current
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 3070.502 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log
+current
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 3175.731 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log
+starter
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 7346.631 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log
+starter
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 7450.178 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log
+current
+Reading data.dat...
+Running K-means with: M=1000000, N=100, K=3, epsilon=0.100000
+[Total Time]: 3230.006 ms
+676adbd797201fdd0096fae23346e4cb2c0958c40f2c551fff44f732b61feb34  start.log
+b40efdc98363f7d611426e190dffe70266cce0f518a69b2a4ebd62673e30f7e0  end.log

@@ -1,0 +1,6 @@
+*.dat
+*.log
+*.o
+*.bin
+/build/
+__pycache__/

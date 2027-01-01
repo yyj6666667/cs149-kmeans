@@ -1,0 +1,7 @@
+Reading data.dat...
+checked 1000000 labels and 300 centroid coordinates
+eebd694097de25bd8fd88a8ccf48106fa1b309224f35568ea9ba59d1c9ba0cb5  full.bin
+Reading data.dat...
+checked 1000000 labels and 300 centroid coordinates
+eebd694097de25bd8fd88a8ccf48106fa1b309224f35568ea9ba59d1c9ba0cb5  full.bin
+Identical final labels and centroids
